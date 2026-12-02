@@ -205,6 +205,7 @@ function renderHomeTab() {
 function renderResearchTab() {
   const categories = {
     'paper': document.getElementById('peer-reviewed-container'),
+    'preprint': document.getElementById('peer-reviewed-container'),
     'patent': document.getElementById('patents-container'),
     'conference': document.getElementById('presentations-container'),
     'poster': document.getElementById('presentations-container')

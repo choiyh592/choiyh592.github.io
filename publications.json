@@ -1,6 +1,26 @@
 ﻿{
     "publications":  [
                          {
+                             "title": "Pace Motion Your Way: Decoupling Content and Timing in Motion Tokenization",
+                             "authors": [
+                                 "Yoonhyeok Choi*",
+                                 "Youngmin Kim*",
+                                 "Donghyun Kim",
+                                 "Junhyeok Kim",
+                                 "Seong Jae Hwang"
+                             ],
+                             "venue": "arXiv preprint (2026)",
+                             "thumbnail": "images/thumbs/katok_thumb.jpg",
+                             "selected": 1,
+                             "type": "preprint",
+                             "award": "",
+                             "tldr": "Motion tokenizers that cut motion at fixed time intervals give the same movement different tokens when it is performed at different speeds. KATok reparametrizes motion by arc length and splits it into two token streams: content tokens for what movement is performed and pacing tokens for when each part happens. A text-to-motion generator predicts content first and pacing second, so a motion can be retimed without changing the movement itself. On HumanML3D and Motion-X it reconstructs and generates motion well, and its content tokens stay stable across execution speeds.",
+                             "links": {
+                                 "pdf": "https://arxiv.org/pdf/2612.01596",
+                                 "project": "https://choiyh592.github.io/KATok/"
+                             }
+                         },
+                         {
                              "title":  "How You Mark It Matters: Particle-Level Framing Effects in a Korean Search Agent",
                              "authors":  [
                                              "Yoonhyeok Choi",
@@ -78,7 +98,7 @@
                              "venue":  "Pacific Symposium on Biocomputing (2025)",
                              "thumbnail":  "images/thumbs/psb.jpg",
                              "tldr":  "Can a routine T2-weighted brain MRI alone predict how patients with acute CNS inflammation will be doing at discharge? A modified 3D DenseNet trained on scans of 483 Severance Hospital patients from 2010–2019 predicted a poor outcome (modified Rankin Scale ≥ 3) in a later 2020–2023 cohort with an AUROC of 0.78 and accuracy of 0.82. Separate models per cause of inflammation gave mixed results (AUROC 0.87 for autoimmune, 0.65–0.67 for bacterial and viral), which pointed toward adding clinical information in a multimodal model.",
-                             "selected":  1,
+                             "selected":  0,
                              "type":  "poster",
                              "award":  "Poster Presentation",
                              "links":  {
